@@ -1,4 +1,4 @@
-# 📊 Sales Performance Dashboard & Business Intelligence | Power BI
+# 📊 Desarrollo de Dashboard de Business Intelligence y Análisis de Ventas con Power BI
 
 ## 🎯 Objetivo
 
