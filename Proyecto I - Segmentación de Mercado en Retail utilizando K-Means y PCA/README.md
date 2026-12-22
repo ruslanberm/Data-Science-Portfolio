@@ -1,4 +1,4 @@
-# 🛒 Customer Segmentation & Product Sales Analysis
+# 🛒 Segmentación de Mercado en Retail utilizando K-Means y PCA
 
 ## 🎯 Objetivo
 
